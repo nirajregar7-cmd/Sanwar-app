@@ -5,6 +5,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { useAuth } from "@/hooks/useAuth";
 import { useCountryConfig } from "@/hooks/useCountryConfig";
+import { Analytics as VercelAnalytics } from "@vercel/analytics/react";
 
 import { InstallPrompt } from "@/components/InstallPrompt";
 import { MobileInstallButton } from "@/components/MobileInstallButton";
@@ -559,6 +560,7 @@ function App() {
             <CustomerBottomNav />
             <InstallPrompt />
             <MobileInstallButton />
+            <VercelAnalytics />
           </TooltipProvider>
         </LocationProvider>
       </QueryClientProvider>
